@@ -16,7 +16,10 @@ storyboard (use figma, each button goes where, use arrows , label the action doi
 
 
 product backlog 
+
+done
 in progress 
+going to do 
 
 
 
