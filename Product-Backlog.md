@@ -1,6 +1,6 @@
-**Course:** CMPUT 301 — Software Engineering
-**Project:** Event Lottery System Application
-**Last Updated:** 2025‑10‑20
+**Course:** CMPUT 301 — Software Engineering\n
+**Project:** Event Lottery System Application\n
+**Last Updated:** 2025‑10‑20\n
 
 ---
 
@@ -89,7 +89,7 @@ Build a simple, fair, and accessible Android app for high‑demand community eve
 | US 03.02.01 | Remove profiles          | As an admin, I want to remove profiles.                        | E9    | SHOULD   |   3 | Soft‑delete with reason; retention policy applied.     | US 03.05.01 |
 | US 03.03.01 | Remove images            | As an admin, I want to remove images.                          | E9    | SHOULD   |   2 | Poster removal shows placeholder.                      | US 03.04.01 |
 
-### LATER (Release 3 — Optional)
+### LATER (Release 3)
 
 | ID          | Title                     | Story                                                     | Epic | Priority | Pts | Acceptance (condensed)                               | Deps        |
 | ----------- | ------------------------- | --------------------------------------------------------- | ---- | -------- | --: | ---------------------------------------------------- | ----------- |
