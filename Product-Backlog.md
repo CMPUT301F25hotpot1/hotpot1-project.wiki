@@ -146,14 +146,6 @@ Build a simple, fair, and accessible Android app for high‑demand community eve
 
 ---
 
-## Sprint Plan (Example)
-
-* **Sprint 1 (Foundations & Entrant MVP):** E1‑Data, Device ID, Event list & details, Join/Leave, QR → Details, basic notifications.
-* **Sprint 2 (Lottery & Organizer):** Create/publish, registration window, sample size, draw winners, invites, accept/decline, final list, chosen/not‑chosen notifications.
-* **Sprint 3 (Dashboards & Admin):** Organizer lists (chosen/cancelled/final), CSV export, mass notifications (selected), posters, profile & history, admin browse/remove, notification logs.
-
----
-
 ## Definitions (DoR/DoD)
 
 * **Definition of Ready (DoR):** Story includes goal, acceptance criteria, UI sketch/reference, data fields, estimate, and no external blocker.
