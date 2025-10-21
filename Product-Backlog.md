@@ -1,5 +1,5 @@
-**Course:** CMPUT 301 — Software Engineering
-**Project:** Event Lottery System Application
+**Course:** CMPUT 301 — Software Engineering  
+**Project:** Event Lottery System Application  
 **Last Updated:** 2025‑10‑20
 
 ---
@@ -12,25 +12,25 @@ Build a simple, fair, and accessible Android app for high‑demand community eve
 
 ## Release Plan
 
-* **Release 1 (MVP):** Entrant discovery, QR → Event Details, join/leave waiting list, organizer create/publish with registration period, simple lottery & invitations, accept/decline, device‑ID loginless identification, Firebase persistence, basic notifications.
+* **Release 1 (MVP):** Entrant discovery, QR → Event Details, join/leave waiting list, organizer create/publish with registration period, simple lottery & invitations, accept/decline, device‑ID loginless identification, Firebase persistence, basic notifications.  
 * **Release 2:** Organizer dashboards (chosen/cancelled/final), CSV export, mass notifications, posters, entrant profile & history, admin browse/remove content and review notification logs.
 
 ---
 
 ## Epics
 
-**E1. Core Platform & Data** — Firebase setup, repositories, security rules, device‑ID identity, notifications plumbing, audit logging.
-**E2. Entrant — Discover & Waiting List** — Event list, filters, details, join/leave, waiting count & status.
-**E3. Entrant — Profile & History** — Create/update profile, contact info, delete profile, history of outcomes.
-**E4. Entrant — Invitations & Notifications** — Chosen/not‑chosen notifications, opt‑out, accept/decline.
-**E5. QR & Deep Links** — Scan QR to open event details; cold‑start deep links; poster display.
-**E6. Organizer — Event Management & Posters** — Create/update, publish/unpublish, registration window, poster upload/update, QR generation.
-**E7. Organizer — Lottery & Attendee Lists** — Configure sample size, draw winners, replacements, chosen/cancelled/final lists.
-**E8. Organizer — Communication & Export** — Segment notifications (waiting/selected/cancelled) and CSV export.
-**E9. Admin — Moderation & Audit** — Browse/remove events/profiles/images, review notification logs, remove violating organizers.
-**E10. Geolocation (Optional)** — Capture join location (with consent), map view, toggle geo requirement.
-**E11. Accessibility & UX** — TalkBack labels, touch targets, empty/loading/error states.
-**E12. Quality Engineering** — Unit/UI tests, CI, analytics/crash handling.
+**E1. Core Platform & Data** — Firebase setup, repositories, security rules, device‑ID identity, notifications plumbing, audit logging.  
+**E2. Entrant — Discover & Waiting List** — Event list, filters, details, join/leave, waiting count & status.  
+**E3. Entrant — Profile & History** — Create/update profile, contact info, delete profile, history of outcomes.  
+**E4. Entrant — Invitations & Notifications** — Chosen/not‑chosen notifications, opt‑out, accept/decline.  
+**E5. QR & Deep Links** — Scan QR to open event details; cold‑start deep links; poster display.  
+**E6. Organizer — Event Management & Posters** — Create/update, publish/unpublish, registration window, poster upload/update, QR generation.  
+**E7. Organizer — Lottery & Attendee Lists** — Configure sample size, draw winners, replacements, chosen/cancelled/final lists.  
+**E8. Organizer — Communication & Export** — Segment notifications (waiting/selected/cancelled) and CSV export.  
+**E9. Admin — Moderation & Audit** — Browse/remove events/profiles/images, review notification logs, remove violating organizers.  
+**E10. Geolocation (Optional)** — Capture join location (with consent), map view, toggle geo requirement.  
+**E11. Accessibility & UX** — TalkBack labels, touch targets, empty/loading/error states.  
+**E12. Quality Engineering** — Unit/UI tests, CI, analytics/crash handling.  
 
 ---
 
