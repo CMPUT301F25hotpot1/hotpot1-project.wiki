@@ -183,21 +183,6 @@ US 02.06.03 | Final enrolled list | As an organizer I want to see final enrolled
 
 ---
 
-## Page Index
-
-* [[Product Vision](https://chatgpt.com/c/68f6cec1-22b8-8333-8d89-5a6a6e1e3662#product-vision)](#product-vision)
-* [[Release Plan](https://chatgpt.com/c/68f6cec1-22b8-8333-8d89-5a6a6e1e3662#release-plan)](#release-plan)
-* [[Epics](https://chatgpt.com/c/68f6cec1-22b8-8333-8d89-5a6a6e1e3662#epics)](#epics)
-* [[Backlog (Now → Next → Later)](https://chatgpt.com/c/68f6cec1-22b8-8333-8d89-5a6a6e1e3662#backlog-now--next--later)](#backlog-now--next--later)
-* [[Acceptance Criteria Samples](https://chatgpt.com/c/68f6cec1-22b8-8333-8d89-5a6a6e1e3662#acceptance-criteria-samples)](#acceptance-criteria-samples)
-* [[Initial Data Model](https://chatgpt.com/c/68f6cec1-22b8-8333-8d89-5a6a6e1e3662#initial-data-model)](#initial-data-model)
-* [[Non‑Functional Requirements](https://chatgpt.com/c/68f6cec1-22b8-8333-8d89-5a6a6e1e3662#non-functional-requirements)](#non-functional-requirements)
-* [[Sprint Plan (Example)](https://chatgpt.com/c/68f6cec1-22b8-8333-8d89-5a6a6e1e3662#sprint-plan-example)](#sprint-plan-example)
-* [[Definitions (DoR/DoD)](https://chatgpt.com/c/68f6cec1-22b8-8333-8d89-5a6a6e1e3662#definitions-dordod)](#definitions-dordod)
-* [[Risks & Assumptions](https://chatgpt.com/c/68f6cec1-22b8-8333-8d89-5a6a6e1e3662#risks--assumptions)](#risks--assumptions)
-
----
-
 ## Product Vision
 
 Build a simple, fair, and accessible Android app for high‑demand community events. Instead of first‑come‑first‑serve, entrants join a **waiting list** during a **registration window**; organizers run a **lottery** to invite a **sample** to sign up; admins keep the platform clean and safe.
