@@ -2,7 +2,7 @@
 <p><strong>Course:</strong> CMPUT 301 — Software Engineering<br>
 <strong>Project:</strong> Event Lottery System Application<br>
 <strong>Last Updated:</strong> 2025‑10‑20<br>
-<strong>Owners:</strong> Product Owner (PO): TBD • Tech Lead: TBD • QA Lead: TBD</p>
+<strong>Owners:</strong> Student Names: </p>
 <hr>
 <h2>Product Vision</h2>
 <p>Build a simple, fair, and accessible Android app for high‑demand community events. Instead of first‑come‑first‑serve, entrants join a <strong>waiting list</strong> during a <strong>registration window</strong>; organizers run a <strong>lottery</strong> to invite a <strong>sample</strong> to sign up; admins keep the platform clean and safe.</p>
