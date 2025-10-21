@@ -1,5 +1,5 @@
 <html><head></head><body><h1>Event Lottery System App — Product Backlog (Wiki)</h1>
-<p><strong>Course:</strong> CMPUT 301 — Software Engineering<br>
+<p><strong>Course:</strong> CMPUT 301 <br>
 <strong>Project:</strong> Event Lottery System Application<br>
 <strong>Last Updated:</strong> 2025‑10‑20<br>
 <strong>Owners:</strong> Student Names: </p>
