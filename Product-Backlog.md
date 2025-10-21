@@ -86,7 +86,6 @@ US 02.06.03 | Final enrolled list | As an organizer I want to see final enrolled
 <p><em>When</em> replacements are drawn, <em>then</em> cancelled entrants are excluded from selection.</p>
 </li>
 </ul>
-<p><em>(All remaining stories follow similar Given/When/Then patterns.)</em></p>
 <hr>
 <h2>Initial Data Model</h2>
 <ul>
@@ -292,8 +291,6 @@ Build a simple, fair, and accessible Android app for high‑demand community eve
 
 * *Given* an invite expires or the organizer cancels, *then* the entrant moves to **Cancelled** with reason and timestamp.
 * *When* replacements are drawn, *then* cancelled entrants are excluded from selection.
-
-*(All remaining stories follow similar Given/When/Then patterns.)*
 
 ---
 
