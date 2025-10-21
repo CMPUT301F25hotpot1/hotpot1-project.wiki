@@ -331,7 +331,6 @@ Build a simple, fair, and accessible Android app for high‑demand community eve
 * **Sprint 1 (Foundations & Entrant MVP):** E1‑Data, Device ID, Event list & details, Join/Leave, QR → Details, basic notifications.
 * **Sprint 2 (Lottery & Organizer):** Create/publish, registration window, sample size, draw winners, invites, accept/decline, final list, chosen/not‑chosen notifications.
 * **Sprint 3 (Dashboards & Admin):** Organizer lists (chosen/cancelled/final), CSV export, mass notifications (selected), posters, profile & history, admin browse/remove, notification logs.
-* **Sprint 4 (Optional & Polish):** Geo features, event series, filters, accessibility sweeps, hardening & test coverage.
 
 ---
 
@@ -347,5 +346,3 @@ Build a simple, fair, and accessible Android app for high‑demand community eve
 * **Messaging delivery:** FCM quota or delivery variability → Provide in‑app inbox fallback.
 * **Device ID persistence:** Device resets/reinstalls may change ID → (Stretch) re‑link via email code.
 * **Fairness & reproducibility:** Use platform RNG.
-
-> Mapping note: All provided course user stories (US xx.xx.xx) are included and traced to epics with MoSCoW priorities and initial point estimates for planning.
