@@ -142,9 +142,6 @@ US 02.06.03 | Final enrolled list | As an organizer I want to see final enrolled
 <li>
 <p><strong>Sprint 3 (Dashboards &amp; Admin):</strong> Organizer lists (chosen/cancelled/final), CSV export, mass notifications (selected), posters, profile &amp; history, admin browse/remove, notification logs.</p>
 </li>
-<li>
-<p><strong>Sprint 4 (Optional &amp; Polish):</strong> Geo features, event series, filters, accessibility sweeps, hardening &amp; test coverage.</p>
-</li>
 </ul>
 <hr>
 <h2>Definitions (DoR/DoD)</h2>
