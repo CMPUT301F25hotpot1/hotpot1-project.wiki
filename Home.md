@@ -1,6 +1,6 @@
-### Welcome to the hotpot1-project wiki!
+# Welcome to the hotpot1-project wiki!
 
-# Team Members
+## Team Members
 - Tianyi Zhang - itswinson
 - Mengxi Zhang - Suna_Rin
 - Yitong Zhao - Cucu520
@@ -8,11 +8,11 @@
 - Mingzhen Yang - Mingzhen03
 - Han Nguyen - haneyng
 
-# Project Part 2 Deliverables
+## Project Part 2 Deliverables
 1. [Product Backlog](https://github.com/CMPUT301F25hotpot1/hotpot1-project/wiki/Product-Backlog)
-2. [User Interface Mockups and Storyboard Sequences] (https://github.com/CMPUT301F25hotpot1/hotpot1-project/wiki/User-Interface-Mockups)
+2. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F25hotpot1/hotpot1-project/wiki/User-Interface-Mockups)
 3. [Object-Oriented Analysis (CRC Cards)](https://github.com/CMPUT301F25hotpot1/hotpot1-project/wiki/CRC-CARDS)
-4. Tool use
+4. Tool use: GitHub & [Figma](https://www.figma.com/design/Iz7srLKOZh5LMUhNdGabtQ/hotpot1-project?node-id=0-1&t=cJvTTjFOZN25eQXA-1)
 
 
 
