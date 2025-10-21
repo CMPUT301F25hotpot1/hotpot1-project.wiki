@@ -15,9 +15,6 @@
 <li>
 <p><strong>Release 2:</strong> Organizer dashboards (chosen/cancelled/final), CSV export, mass notifications, posters, entrant profile &amp; history, admin browse/remove content and review notification logs.</p>
 </li>
-<li>
-<p><strong>Release 3 (Optional):</strong> Geo features (join location, geo requirement), event series/recurrence, richer filtering, accessibility polish.</p>
-</li>
 </ul>
 <hr>
 <h2>Epics</h2>
@@ -179,7 +176,7 @@ US 02.06.03 | Final enrolled list | As an organizer I want to see final enrolled
 **Course:** CMPUT 301 — Software Engineering
 **Project:** Event Lottery System Application
 **Last Updated:** 2025‑10‑20
-**Owners:** Product Owner (PO): TBD • Tech Lead: TBD • QA Lead: TBD
+**Owners:** Student Names:
 
 ---
 
@@ -193,7 +190,6 @@ Build a simple, fair, and accessible Android app for high‑demand community eve
 
 * **Release 1 (MVP):** Entrant discovery, QR → Event Details, join/leave waiting list, organizer create/publish with registration period, simple lottery & invitations, accept/decline, device‑ID loginless identification, Firebase persistence, basic notifications.
 * **Release 2:** Organizer dashboards (chosen/cancelled/final), CSV export, mass notifications, posters, entrant profile & history, admin browse/remove content and review notification logs.
-* **Release 3 (Optional):** Geo features (join location, geo requirement), event series/recurrence, richer filtering, accessibility polish.
 
 ---
 
@@ -350,6 +346,6 @@ Build a simple, fair, and accessible Android app for high‑demand community eve
 
 * **Messaging delivery:** FCM quota or delivery variability → Provide in‑app inbox fallback.
 * **Device ID persistence:** Device resets/reinstalls may change ID → (Stretch) re‑link via email code.
-* **Fairness & reproducibility:** Use platform RNG; (Optional) log draw seed for audit.
+* **Fairness & reproducibility:** Use platform RNG.
 
 > Mapping note: All provided course user stories (US xx.xx.xx) are included and traced to epics with MoSCoW priorities and initial point estimates for planning.
