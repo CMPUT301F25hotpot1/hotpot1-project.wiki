@@ -7,7 +7,8 @@
 <img width="212" height="386" alt="Screenshot 2025-10-20 at 7 21 21 PM" src="https://github.com/user-attachments/assets/1c88f63a-7c10-41b7-8e10-1586c03318fb" />
 <img width="560" height="463" alt="hotpot1_storyboard_mockups_event_specs" src="https://github.com/user-attachments/assets/9b34e714-732b-4641-a8f2-00b820244969" />
 <img width="231" height="402" alt="Screenshot 2025-10-20 at 7 21 31 PM" src="https://github.com/user-attachments/assets/3561d839-7793-48df-8e98-6169718aeb7f" />
-<img width="251" height="226" alt="Screenshot 2025-10-20 at 7 21 57 PM" src="https://github.com/user-attachments/assets/60a132d0-11f0-475d-9817-12ad37cdcf05" />
+<img width="247" height="214" alt="hotpot1_storyboard_mockups_buttons" src="https://github.com/user-attachments/assets/325223a4-c706-44f8-88bc-ed463f3b2779" />
 
 # Storyboard Use Case Flows
-<img width="fit" height="fit" alt="Storyboard_Userflow" src="https://github.com/user-attachments/assets/c8eab49b-ade0-4781-9483-cd600b7e24a6" />
+<img width="fit" height="fit" alt="hotpot1_storyboard_userflow" src="https://github.com/user-attachments/assets/bc1d3bcb-4fe9-4c5c-a4f9-7bd42ccccc50" />
+
