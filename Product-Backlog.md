@@ -172,7 +172,6 @@ US 02.06.03 | Final enrolled list | As an organizer I want to see final enrolled
 **Course:** CMPUT 301 — Software Engineering
 **Project:** Event Lottery System Application
 **Last Updated:** 2025‑10‑20
-**Owners:** Student Names:
 
 ---
 
