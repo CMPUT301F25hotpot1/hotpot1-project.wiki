@@ -29,7 +29,6 @@
 <strong>E10. Geolocation (Optional)</strong> — Capture join location (with consent), map view, toggle geo requirement.<br>
 <strong>E11. Accessibility &amp; UX</strong> — TalkBack labels, touch targets, empty/loading/error states.<br>
 <strong>E12. Quality Engineering</strong> — Unit/UI tests, CI, analytics/crash handling.</p>
-<p><em>Epic "Done" means: feature observable on device, persisted in Firebase with rules, tests included for core flows, and basic error/empty/loading states implemented.</em></p>
 <hr>
 <h2>Backlog (Now → Next → Later)</h2>
 <p><strong>Columns:</strong> ID • Title • Story • Epic • Priority (MUST/SHOULD/COULD) • Points • Acceptance (condensed) • Dependencies</p>
@@ -202,8 +201,6 @@ Build a simple, fair, and accessible Android app for high‑demand community eve
 **E10. Geolocation (Optional)** — Capture join location (with consent), map view, toggle geo requirement.
 **E11. Accessibility & UX** — TalkBack labels, touch targets, empty/loading/error states.
 **E12. Quality Engineering** — Unit/UI tests, CI, analytics/crash handling.
-
-*Epic "Done" means: feature observable on device, persisted in Firebase with rules, tests included for core flows, and basic error/empty/loading states implemented.*
 
 ---
 
