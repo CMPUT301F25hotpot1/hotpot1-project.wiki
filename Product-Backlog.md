@@ -1,6 +1,6 @@
-**Course:** CMPUT 301 — Software Engineering\n
-**Project:** Event Lottery System Application\n
-**Last Updated:** 2025‑10‑20\n
+**Course:** CMPUT 301 — Software Engineering
+**Project:** Event Lottery System Application
+**Last Updated:** 2025‑10‑20
 
 ---
 
