@@ -1,14 +1,20 @@
 # Storyboard Screen Descriptions
-<img width="546" height="589" alt="Screenshot 2025-10-20 at 7 19 21 PM" src="https://github.com/user-attachments/assets/6ef8ecf6-520f-4551-ada8-c9c89859d95a" />
-<img width="609" height="694" alt="Screenshot 2025-10-20 at 7 20 16 PM" src="https://github.com/user-attachments/assets/145ec9ab-40fa-4b35-9d70-5adc1c702c6e" />
-<img width="401" height="275" alt="Screenshot 2025-10-20 at 7 20 28 PM" src="https://github.com/user-attachments/assets/8acead21-5aa5-48dc-918c-0332a8f5af08" />
-<img width="fit" height="fit" alt="hotpot1_storyboard_mockups_entrant_screens" src="https://github.com/user-attachments/assets/93671859-d896-4572-ad78-b5e4eaa2ba9b" />
-<img width="522" height="338" alt="Screenshot 2025-10-20 at 7 21 12 PM" src="https://github.com/user-attachments/assets/a5723f9f-2828-42a8-9822-48ce1d5d00a7" />
-<img width="212" height="386" alt="Screenshot 2025-10-20 at 7 21 21 PM" src="https://github.com/user-attachments/assets/1c88f63a-7c10-41b7-8e10-1586c03318fb" />
-<img width="560" height="463" alt="hotpot1_storyboard_mockups_event_specs" src="https://github.com/user-attachments/assets/9b34e714-732b-4641-a8f2-00b820244969" />
-<img width="231" height="402" alt="Screenshot 2025-10-20 at 7 21 31 PM" src="https://github.com/user-attachments/assets/3561d839-7793-48df-8e98-6169718aeb7f" />
-<img width="247" height="214" alt="hotpot1_storyboard_mockups_buttons" src="https://github.com/user-attachments/assets/325223a4-c706-44f8-88bc-ed463f3b2779" />
+
+<img width="fit" height="fit" alt="PP3_v1_hotpot1_storyboard_mockups_admin_screens" src="https://github.com/user-attachments/assets/82e5d9a6-dbca-4a89-aa3c-cbcf1a14441b" />    
+
+**Entrant Screens**  
+<img width="fit" height="fit" alt="PP3_v1_hotpot1_storyboard_mockups_entrant_screens" src="https://github.com/user-attachments/assets/d323eec6-a040-4b2d-a2d8-0d9fc93a9d0c" />    
+
+**Organizer Screens**  
+<img width="fit" height="fit" alt="PP3_v1_hotpot1_storyboard_mockups_organizer_screens" src="https://github.com/user-attachments/assets/a272486d-a478-4959-8ed8-f367d4e83b72" />        
+
+<img width="fit" height="fit" alt="PP3_v1_hotpot1_storyboard_mockups_organizer_functions" src="https://github.com/user-attachments/assets/7cb24149-fe85-4562-92e4-e0e58d4e7c0b" />    
+
+<img width="fit" height="fit" alt="PP3_v1_hotpot1_storyboard_mockups_alerts" src="https://github.com/user-attachments/assets/93677307-8aab-49b5-80ce-0541d31b298d" />    
+
+<img width="fit" height="fit" alt="PP3_v1_hotpot1_storyboard_mockups_pop_ups" src="https://github.com/user-attachments/assets/3276191f-58af-4e50-8f7b-26a9c780ce83" />    
+
 
 # Storyboard Use Case Flows
-<img width="fit" height="fit" alt="hotpot1_storyboard_userflow" src="https://github.com/user-attachments/assets/bc1d3bcb-4fe9-4c5c-a4f9-7bd42ccccc50" />
+<img width="fit" height="fit" alt="PP3_v1_hotpot1_storyboard_userflow" src="https://github.com/user-attachments/assets/fc574f3e-66da-408e-9f7c-d76c2dd8d809" />
 
