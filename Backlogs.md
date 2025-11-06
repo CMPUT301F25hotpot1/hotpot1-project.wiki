@@ -40,8 +40,10 @@
 | US 01.01.01   | Join waiting list                    |            3 |     No     |
 | US 01.06.01   | View event details via QR code       |            3 |     No     |
 | US 01.06.02   | Sign up via event details (new user) |            3 |     No     |
-| US 01.02.01   | Create profile                       |            3 |     No     |
-| US 01.02.02   | Edit profile                         |            3 |     No     |
+| US 01.02.01   | Create profile                       |            3 |     Yes    |
+| US 01.02.02   | Edit profile                         |            3 |     Yes    |
+| US 01.07.01   | Identification by device             |            3 |     Yes    |
+| US 01.02.04   | Delete profile                       |            3 |   Partial  |
 | US 01.02.03   | View event history                   |            3 |     No     |
 | US 01.01.02   | Leave waiting list                   |            2 |     No     |
 | US 01.05.02   | Accept / sign up for event           |            3 |     No     |
