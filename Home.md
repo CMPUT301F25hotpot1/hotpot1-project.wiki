@@ -22,7 +22,7 @@
 5. Object-Oriented Design (UML)
 6. Product Backlog
 7. User Interface Mockups and Storyboard Sequences
-8. Sprint Planning and Reviews
+8. [Sprint Planning and Reviews](https://github.com/CMPUT301F25hotpot1/hotpot1-project/wiki/Sprint-Planning-and-Reviews)
 9. Demonstration
 10. Tool use: GitHub, [Figma](https://www.figma.com/design/Iz7srLKOZh5LMUhNdGabtQ/hotpot1-project?node-id=0-1&t=cJvTTjFOZN25eQXA-1) & [drawio]().
 
