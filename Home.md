@@ -19,7 +19,7 @@
 - Fixed user hierarchy in prototype & mockups
 - CRC cards and backlog are now in proper format
 2. [Code Base of Prototype & Test Cases](https://github.com/CMPUT301F25hotpot1/hotpot1-project)
-3. Code Documentation (comment & Javadocs)
+3. Code Documentation (comment & [Javadocs](https://github.com/CMPUT301F25hotpot1/hotpot1-project/tree/main/doc/javadoc-dir))
 5. [Object-Oriented Design (UML)](https://github.com/CMPUT301F25hotpot1/hotpot1-project/wiki/Object%E2%80%90Oriented-Programming#uml-diagram)
 6. [Product Backlog](https://github.com/orgs/CMPUT301F25hotpot1/projects/4)
 7. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F25hotpot1/hotpot1-project/wiki/User-Interface-Mockups)
