@@ -2,6 +2,8 @@
 # UML Diagram
 
 
+![hotpot1-project drawio](https://github.com/user-attachments/assets/e2021c97-b240-414a-89e1-7308fba09e6c)
+
 ---
 
 # CRC Cards
