@@ -15,3 +15,6 @@ Finish:
 
 10.30 
 assign works to everyone and go through Storyboard.
+
+11.6 
+We discussed the problems of project. We went through all the process of part 3, made everyone connect to each other.
