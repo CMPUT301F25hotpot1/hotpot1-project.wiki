@@ -51,7 +51,7 @@ On this sprint, we focus on updating functionalities that we have made buttons f
 
 - Mengxi and Yitong will work on missing/incomplete admin functionalities (browse images, remove image/event and see notification logs).
 
-- Limeng and Mingzhen will work on finishing up notification functions (sending & receiving), QR functions and missing entrant interactions with events.
+- Limeng and Mingzhen will work on finishing up notification functions (sending & receiving), QR functions, lottery policy and missing entrant interactions with events.
 
 - Tianyi will work on organizer-related functions such as drawing winners, cancelling entrants, generate CSV and map.
 
