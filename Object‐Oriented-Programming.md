@@ -1,8 +1,7 @@
 
 # UML Diagram
 
-
-![hotpot1-project drawio](https://github.com/user-attachments/assets/e2021c97-b240-414a-89e1-7308fba09e6c)
+<img width="fit" height="fit" alt="hotpot1-project drawio-pp4v1" src="https://github.com/user-attachments/assets/c9166785-ff6f-490b-8bc5-bbfedf55e151" />
 
 ---
 
