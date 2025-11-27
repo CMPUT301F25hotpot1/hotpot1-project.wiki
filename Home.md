@@ -45,6 +45,7 @@
 ## Project Part 4 Deliverables
 1. Addressing Feedback:
 - Added product backlog labels to the wiki
+- Updated UML file format for easier viewing
 - Updated sprint planning formats
 - Updating prototype to look the same as the app (in progress)
 2. [Code Base of Prototype & Test Cases](https://github.com/CMPUT301F25hotpot1/hotpot1-project)
