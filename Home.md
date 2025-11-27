@@ -9,7 +9,7 @@
 - Han Nguyen - haneyng
 
 ## Product Backlog
-**[Product Backlog](https://github.com/orgs/CMPUT301F25hotpot1/projects/4)**
+**[Link to backlog](https://github.com/orgs/CMPUT301F25hotpot1/projects/4)**
 
 ### Priority
 - **P0**: Must be done early to make sure other user stories can work
