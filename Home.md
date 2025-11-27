@@ -36,8 +36,8 @@
 2. [Code Base of Prototype & Test Cases](https://github.com/CMPUT301F25hotpot1/hotpot1-project)
 3. Code Documentation (comment & [Javadocs](https://github.com/CMPUT301F25hotpot1/hotpot1-project/tree/main/doc/javadoc-dir))
 5. [Object-Oriented Design (UML)](https://github.com/CMPUT301F25hotpot1/hotpot1-project/wiki/Object%E2%80%90Oriented-Programming#uml-diagram)
-6. [Product Backlog](https://github.com/orgs/CMPUT301F25hotpot1/projects/4)
-7. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F25hotpot1/hotpot1-project/wiki/User-Interface-Mockups)
+6. [Product Backlog](https://github.com/orgs/CMPUT301F25hotpot1/projects/4/views/1?filterQuery=iteration%3AIteration)
+7. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F25hotpot1/hotpot1-project/wiki/Project-Part-3-Deliverables/_edit#user-interface-mockups-and-storyboard-sequences)
 8. [Sprint Planning and Reviews](https://github.com/CMPUT301F25hotpot1/hotpot1-project/wiki/Sprint-Planning-and-Reviews#iteration-1-project-part-3)
 9. Demonstration - Set to be on November 20.
 10. Tool use: GitHub, Firebase, [Figma](https://www.figma.com/design/Iz7srLKOZh5LMUhNdGabtQ/hotpot1-project?node-id=0-1&t=cJvTTjFOZN25eQXA-1) & [drawio](https://drive.google.com/file/d/1hwxMf_Uv96merBNIF_FauOkCSLZfzRI5/view?usp=sharing).
@@ -48,7 +48,7 @@
 - Updated UML file format for easier viewing
 - Updated sprint planning formats
 - Updating prototype to look the same as the app (in progress)
-2. [Code Base of Prototype & Test Cases](https://github.com/CMPUT301F25hotpot1/hotpot1-project)
+2 & 4. [Code Base of Prototype & Test Cases](https://github.com/CMPUT301F25hotpot1/hotpot1-project)
 3. Code Documentation (comment & [Javadocs](https://github.com/CMPUT301F25hotpot1/hotpot1-project/tree/main/doc/javadoc-dir))
 5. [Object-Oriented Design (UML)](https://github.com/CMPUT301F25hotpot1/hotpot1-project/wiki/Object%E2%80%90Oriented-Programming#uml-diagram)
 6. [Product Backlog](https://github.com/CMPUT301F25hotpot1/hotpot1-project/wiki/Home/_edit#product-backlog)
