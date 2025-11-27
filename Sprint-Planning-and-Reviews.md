@@ -55,4 +55,4 @@ On this sprint, we focus on updating functionalities that we have made buttons f
 
 - Tianyi will work on organizer-related functions such as drawing winners, cancelling entrants, generate CSV and map.
 
-- Since profile-related functions are done, Han will take care of updating the app's XML and address documentation/wiki-related feedback until Monday. Han will check in with the group on Monday for leftover user stories that may need additional help.
+- Since profile-related functions are done, Han will take care of updating the app's XML and address documentation/wiki-related feedback until Monday, then she will check in to get additional work to do until end of the sprint. On Wednesday, Han checked in and was assigned map functions & QR code display functions to work on.
