@@ -28,3 +28,7 @@ We go through the demo today. Some problems:
 - Image-related functionalities are on hold because images are hard coded
 
 We also hear some feedback given in the email and go through demo process for Project 4
+
+11.27
+We have a check in of last week's progress and confirm some clarifications:
+- Clarify things regarding geolocation
