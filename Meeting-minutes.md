@@ -9,9 +9,9 @@ introducing the project
 
 ### 10.20
 Finish:
--CRC
--Storyboard
--Backlog
+- CRC
+- Storyboard
+- Backlog
 
 ### 10.30 
 We go through the problems of the storyboard
