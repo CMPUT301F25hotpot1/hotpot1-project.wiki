@@ -15,9 +15,10 @@ Finish:
 
 ### 10.30 
 We go through the problems of the storyboard
-- Problems with the Entrant/Organizer/Admin user hierarchy
-We integrated some feedback during the meeting such as using GitHub backlog activity
-We also assign work for everyone based on core functionalities (more details in Sprint Planning)
+- Problems with the Entrant/Organizer/Admin user hierarchy  
+
+We integrated some feedback during the meeting such as using GitHub backlog activity  
+We also assign work for everyone based on core functionalities (more details in Sprint Planning)  
 
 ### 11.6 
 We discussed the problems of the project. We went through all the process of part 3, made everyone connect to each other.
