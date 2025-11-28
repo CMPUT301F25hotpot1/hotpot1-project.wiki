@@ -16,7 +16,7 @@
 - **P1**: Important to app but can be done later
 - **P2**: Not as important and can be done near the end
 
-### Size:
+### Size
 - **XS**: Problem can be solved with functions
 - **S**: Problem should take one or a few classes
 - **M**: Problem may require completing multiple classes
