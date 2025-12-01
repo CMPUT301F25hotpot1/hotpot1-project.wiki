@@ -1,6 +1,6 @@
 
 # UML Diagram
-<img width="3857" height="4142" alt="hotpot1-project drawio" src="https://github.com/user-attachments/assets/ece3526c-4211-469d-9ba8-76740681af3d" />
+<img width="fit" height="fit" alt="hotpot1-project drawio" src="https://github.com/user-attachments/assets/ece3526c-4211-469d-9ba8-76740681af3d" />
 
 ---
 
