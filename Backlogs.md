@@ -19,15 +19,15 @@
 
 | User Story ID | Summary                                      | Story Points | Completed? |
 | ------------- | -------------------------------------------- | -----------: | :--------: |
-| US 02.01.01   | Create event                                 |            5 |     No     |
-| US 02.06.01   | See chosen entrants                          |            3 |     No     |
-| US 02.06.04   | Cancel entrant                               |            3 |     No     |
-| US 02.05.02   | Draw specified amount of winners             |            5 |     No     |
-| US 02.05.03   | Draw replacement winners (chosen < capacity) |            5 |     No     |
-| US 02.05.01   | Send notifications to winners/entrants       |            3 |     No     |
-| US 02.02.01   | Export CSV of signed-up winners              |            3 |     No     |
-| US 02.02.02   | View map (event location)                    |            2 |     No     |
-| —             | View & export QR code (PNG)                  |            3 |     No     |
+| US 02.01.01   | Create event                                 |            5 |     Yes    |
+| US 02.06.01   | See chosen entrants                          |            3 |     Yes    |
+| US 02.06.04   | Cancel entrant                               |            3 |     Yes    |
+| US 02.05.02   | Draw specified amount of winners             |            5 |     Yes    |
+| US 02.05.03   | Draw replacement winners (chosen < capacity) |            5 |     Yes    |
+| US 02.05.01   | Send notifications to winners/entrants       |            3 |     Yes    |
+| US 02.02.01   | Export CSV of signed-up winners              |            3 |     Yes    |
+| US 02.02.02   | View map (event location)                    |            2 |     Yes    |
+| —             | View & export QR code (PNG)                  |            3 |     Yes    |
 
 
 # Planned to Release – Entrant
