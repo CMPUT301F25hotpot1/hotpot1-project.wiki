@@ -3,13 +3,11 @@
 
 
 **Entrant Screens**    
-<img width="fit" height="fit" alt="Slice 3" src="https://github.com/user-attachments/assets/f46a42a8-ea03-43f6-b241-b3518fbfc68f" />
+<img width="fit" height="fit" alt="Slice 3" src="https://github.com/user-attachments/assets/b28f0240-9852-4af3-9278-3bd1fc782ff5" />
 
 
 **Organizer Screens**  
 <img width="fit" height="fit" alt="Slice 2" src="https://github.com/user-attachments/assets/bede89ab-8392-487e-9d1b-5223c1dd1660" />
 
 # Storyboard Use Case Flows
-<img width="fit" height="fit" alt="Slice 1" src="https://github.com/user-attachments/assets/d95b47cf-0255-4353-ade1-27418413efe8" />
-
-
+<img width="fit" height="fit" alt="Slice 1" src="https://github.com/user-attachments/assets/f846d600-eee0-4bbc-88a4-1c39358946fc" />
