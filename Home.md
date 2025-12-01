@@ -49,7 +49,7 @@
 - Updated sprint planning formats
 - Updating prototype to look the same as the app (in progress)
 2 & 4. [Code Base of Prototype & Test Cases](https://github.com/CMPUT301F25hotpot1/hotpot1-project)
-3. Code Documentation (comment & [Javadocs](https://github.com/CMPUT301F25hotpot1/hotpot1-project/tree/main/doc/javadoc-dir))
+3. Code Documentation (comment & [Javadocs](https://github.com/CMPUT301F25hotpot1/hotpot1-project/tree/main/doc/javadoc-dir-p4))
 5. [Object-Oriented Design (UML)](https://github.com/CMPUT301F25hotpot1/hotpot1-project/wiki/Object%E2%80%90Oriented-Programming#uml-diagram)
 6. [Product Backlog](https://github.com/CMPUT301F25hotpot1/hotpot1-project/wiki/Home/_edit#product-backlog)
 7. [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F25hotpot1/hotpot1-project/wiki/User-Interface-Mockups)
